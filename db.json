@@ -1,0 +1,22 @@
+{
+    "usuarios": [
+    {
+        "id": 1,
+        "nome": "Raul Teles",
+        "email": "raulteles05@gmail.com",
+        "senha": "2468"
+    },
+    {
+        "id": 2,
+        "nome": "Rayanne Carvalho",
+        "email": "raycarvalho29@gmail.com",
+        "senha": "5713"
+    },
+    {
+        "id": 3,
+        "nome": "Candido Oliveira",
+        "email": "candoli75@gmail.com",
+        "senha": "2468"
+    }
+]
+}
